@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
-<title>Онлайн-пианино — синтез</title>
+<title>Онлайн-пианино — синтез · B2 — F7</title>
 <style>
   :root {
     --white-w: 52px;
@@ -92,6 +92,19 @@
 
   .row-wrap { display: flex; flex-direction: column; align-items: center; gap: 4px; }
   .row-title { font-size: 11px; color: #666; }
+
+  .home-link {
+    margin-top: 24px;
+    font-size: 13px;
+    color: #ccc;
+    text-decoration: none;
+    opacity: 0.75;
+    transition: opacity .15s;
+  }
+  .home-link:hover {
+    opacity: 1;
+    text-decoration: underline;
+  }
 </style>
 </head>
 <body>
@@ -110,6 +123,8 @@
     <div class="row-title">Клавиатура 2 (F5 — F7)</div>
     <div class="keyboard" id="kb2"></div>
   </div>
+
+  <a class="home-link" href="../index.html">← На главную</a>
 
 <script src="https://unpkg.com/pico-piano-synth@0.4.1/dist/piano-synth-embedded.min.js"></script>
 <script type="module">
